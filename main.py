@@ -1,4 +1,4 @@
-"""MILO FORMULA - Milo the Orange Cat & the Rain Lantern.
+"""MILO FORMULA - Scene-Locked: Milo the Orange Cat & the Rain Lantern.
 
 Writes the animation formula (1-1000 chars) to /output/entry.txt.
 Stdlib only; deterministic: the same text on every run.
@@ -15,12 +15,12 @@ FORMULA = (
     "a paper lantern, warm glow. 3 Milo carries the lantern through puddles, "
     "reflections. 4 Lantern lights a dark alley, Milo's eyes glow. "
     "5 Dawn, rain stops, lantern dims, Milo sleeps beside it.\n"
-    "SOUND LOCK: rain -18dB, lantern hum 120Hz sine -24dB, soft piano C major "
+    "SOUND LOCK: rain -18dB, lantern hum 120Hz sine -24dB, piano C major "
     "70bpm, no dialogue; one meow in scene 2.\n"
     "WORKFLOW: Runway Gen-4 image-to-video 24fps 720p, seed 42 locked > Topaz "
     "Video AI upscale 1080p, denoise 30 > DaVinci Resolve grade: teal shadows, "
     "amber highlights, contrast +12. Camera: 35mm, eye-level, slow dolly-in "
-    "0.5m/s. Check frame 1 vs 144; reject if eyes/whiskers change.\n"
+    "0.5m/s. Check frames 1, 72, 144; reject if eyes/whiskers change.\n"
     "NEGATIVE: no extra cats, no text, no morphing, no extra limbs."
 )
 
